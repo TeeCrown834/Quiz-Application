@@ -14,51 +14,71 @@
 </head>
 
 <body>
+    <!-- successful login preparatory modal -->
+    <div id="overlay-modal" class="overlay">
+        <div class="modal">
+            <h1>You are about to begin the quiz</h1>
+            <p>Kindly note that this quiz is timed and you are expected to complete the quiz with in 5minutes. Ensure to
+                click the submit button if you finish before the stated time. If you do not finish before time out,
+                the
+                system will automatically submit for you. <br>Good Luck !!!</p>
+            <p>Click <span style="font-weight: bold;">START</span> to begin...</p>
+
+            <button onclick="gotoQuiz()">START</button>
+
+        </div>
+    </div>
+
+    <!-- navbar section -->
     <div class="navbar">
         <div class="image">
-            <img src="project logo.jpg" width="50" height="50">
+            <img src="assets/project logo.jpg" width="50" height="50">
             <h4>Tee's Crown<br>quiz test</h4>
         </div>
         <ul>
-            <a href="index.html">
+            <li><a href="index.html">Login</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="program.html">Programs</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <!-- <a href="index.html">
                 <li>Login</li>
             </a>
-            <li>About</li>
-            <li>Programs</li>
-            <li>Testimonials</li>
-            <li>Contact</li>
+            <a href="about.html">
+                <li>About</li>
+            </a>
+            <a href="program.html">
+                <li>Programs</li>
+            </a>
+            <a href="testimonials.html">
+                <li>Testimonials</li>
+            </a>
+            <a href="contact.html">
+                <li>Contact</li>
+            </a> -->
         </ul>
-        <div class="icon">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                class="icon icon-tabler icons-tabler-outline icon-tabler-phone">
-                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                <path
-                    d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
-            </svg>
-            <p>Emergency Line</p>
-        </div>
-    </div>
-    <div id="signup">
-        <div class="signupform">
-            <div class="form-group email-input">
-                <label>Email : </label>
-                <input type="email" id="email">
-            </div>
-            <div class="form-group password-input">
-                <label>Password : </label>
-                <input type="password" id="password" />
-            </div>
-        </div>
-        <img class="signupimg" src="quizpicture.webp" alt="">
     </div>
 
-    <button onclick="gotoQuiz()" class="submit">Submit</button>
-    <script>
-        function gotoQuiz() {
-            window.location.href = "quiz.html"
-        }
-    </script>
+    <!-- login form -->
+    <div id="signup">
+        <form id="signupform" class="signupform">
+            <div class="form-group">
+                <label>Email : </label>
+                <input type="email" id="email">
+                <small class="error emailError"></small>
+            </div>
+            <div class="form-group">
+                <label>Password : </label>
+                <input type="password" id="password" />
+                <small class="error passwordError"></small>
+            </div>
+            <div>
+                <button type="submit" class="submit">Submit</button>
+            </div>
+        </form>
+        <img class="signupimg" src="assets/quizpicture.webp" alt="">
+    </div>
 </body>
+<script src="scripts/script.js"></script>
 
 </html>

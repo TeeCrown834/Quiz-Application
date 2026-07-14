@@ -4,41 +4,90 @@
   }
 
   body {
-      background: url(darkmodebackground.png);
+      background: url(assets/darkmodebackground.png);
       font-family: 'Nunito' sans-serif;
+  }
+
+  .quiz-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      width: 100%;
+      padding: 20px 30px;
+      box-sizing: border-box;
+  }
+
+  .left-header {
+      display: flex;
+      flex-direction: column;
+  }
+
+  .left-header h1 {
+      margin: 0;
+      color: white;
+      font-size: 40px;
+  }
+
+  .left-header h2 {
+      margin-top: 20px;
+      color: #ff6b6b;
+      font-size: 28px;
+  }
+
+  .right-header {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+  }
+
+  .right-header h4 {
+      margin: 0;
+      color: white;
+      font-size: 22px;
+  }
+
+  .right-header h4:hover {
+      color: #EF4444;
+  }
+
+  .right-header h3 {
+      margin-top: 20px;
+      color: white;
+      font-size: 24px;
+  }
+
+  .right-header h3:hover {
+      color: #EF4444;
+  }
+
+  .option {
+      width: 95%;
+      margin: 20px auto;
+      background: white;
+      border-radius: 20px;
+      padding: 30px;
+      box-sizing: border-box;
+  }
+
+  .english h2 {
+      margin: 20px;
   }
 
   #signup {
       width: 100%;
       display: flex;
-      justify-content: center;
+      justify-content: space-around;
       align-items: center;
-  }
-
-  .signupform {
-      height: 5=30vh;
-      border-radius: 40px;
-      padding: 15px 20px;
-  }
-
-  .email-input {
-      border-top-left-radius: 20px;
-      border-top-right-radius: 20px;
-  }
-
-  .password-input {
-      border-bottom-left-radius: 20px;
-      border-bottom-right-radius: 20px;
   }
 
   .signupimg {
       height: 60vh;
-      width: 700px;
+      /* width: 700px; */
       border-radius: 20px;
   }
 
   .form-group {
-      padding: 20px 50px;
+      padding: 20px 0px;
       font-size: 20px;
       gap: 10px;
       color: white;
@@ -46,25 +95,173 @@
 
   }
 
-  .form-group label:hover {
-      color: #EF4444;
+  .form-group label {
+      font-size: 16px;
+      margin-bottom: 4px;
   }
 
   .form-group input {
-      width: 300px;
-      height: 30px;
-      border-radius: 20px;
-      margin-left: 20px;
-      display: block;
-      align-items: center;
+      width: 100%;
+      outline: none;
+      border: none;
+      border-radius: 8px;
+      padding: 10px;
   }
 
   .submit {
-      margin: 20px 180px;
+      margin: 20px 0px;
       border-radius: 20px;
       background: #EF4444;
+      border: none;
+      color: white;
       width: 150px;
       height: 30px;
+      float: right;
+  }
+
+  /* OVERLAY SUCCESS MODAL */
+  .overlay {
+      position: absolute;
+      width: 100%;
+      height: 100vh;
+      z-index: 999;
+      background-color: rgba(0, 0, 0, 0.7);
+      display: none;
+      justify-content: center;
+      align-items: center;
+  }
+
+  .modal {
+      background-color: white;
+      width: 400px;
+      border-radius: 30px;
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+
+  }
+
+  .modal h1 {
+      font-size: 22px;
+      text-align: center;
+  }
+
+  .modal p {
+      font-size: 14px;
+      text-align: center;
+  }
+
+  .modal button {
+      font-size: 14px;
+      text-align: center;
+      border: none;
+      color: white;
+      background-color: #EF4444;
+      border-radius: 4px;
+      padding: 6px;
+  }
+
+  .write-up {
+      color: white;
+      font-size: 18px;
+      padding: 20px 40px;
+      /* color: rgb(10, 0, 0); */
+      width: 800px;
+      height: 450px;
+      border-radius: 20px;
+      margin-left: 200px;
+      text-decoration: dotted;
+      /* background-image: url(assets/flower.avif); */
+      background: rgba(128, 128, 128, 0.15);
+      backdrop-filter: blur(15px);
+  }
+
+  .about h2 {
+      margin-bottom: 20px;
+  }
+
+  .about h2:hover {
+      color: #EF4444;
+  }
+
+  .about p {
+      margin-bottom: 20px;
+  }
+
+  .mission h2 {
+      margin-bottom: 20px;
+  }
+
+  .mission h2:hover {
+      color: #EF4444;
+  }
+
+  .mission p {
+      margin-bottom: 20px;
+  }
+
+  .goal h2 {
+      margin-bottom: 20px;
+  }
+
+  .goal h2:hover {
+      color: #EF4444;
+  }
+
+  .programs-list {
+      color: white;
+      background: rgba(128, 128, 128, 0.15);
+      backdrop-filter: blur(15px);
+      padding: 20px 40px;
+      padding-bottom: 0px;
+      margin-top: 50px;
+      margin-bottom: 20px;
+      font-size: 20px;
+      list-style: none;
+      width: 1000px;
+      height: 350px;
+      margin-left: 90px;
+      margin-right: 20px;
+      font-weight: bolder;
+      border-radius: 20px;
+  }
+
+  .programs-list h2 {
+      margin-bottom: 20px;
+  }
+
+  .programs-list h2:hover {
+      color: #EF4444;
+  }
+
+  .programs-list p {
+      margin-bottom: 20px;
+  }
+
+  .programs-list li {
+      margin-bottom: 5px;
+  }
+
+  .contact {
+      display: flex;
+      padding: 20px 50px;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      gap: 30px;
+      font-size: 20px;
+  }
+
+  .number p :hover {
+      color: #EF4444;
+  }
+
+  .number p {
+      margin-bottom: 10px;
+      margin-top: 10px;
   }
 
   .navbar {
@@ -73,7 +270,29 @@
       padding-top: 5px;
       padding-left: 20px;
       color: white;
-      margin-bottom: 80px;
+      margin-bottom: 50px;
+      list-style: none;
+      gap: 30px;
+  }
+
+  .navbar ul li {
+      list-style: none;
+  }
+
+  .navbar ul li a {
+      text-decoration: none;
+      color: white;
+      font-size: 15px;
+      font-weight: 600;
+      transition: 0.3s;
+  }
+
+  .navbar ul li a:hover {
+      color: crimson;
+  }
+
+  .our-quizzes {
+      margin-top: 20px;
   }
 
   .image {
@@ -86,31 +305,103 @@
       color: #EF4444;
   }
 
+  .testimonial {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 80px;
+      padding-top: 30px;
+      padding-bottom: 30px;
+      background: url(assets\testimonial.jpg);
+      width: 1260px;
+      height: 350px;
+      border-radius: 100%;
+      margin-left: 10px;
+      margin-right: 10px;
+  }
+
+  .boy {
+      background: rgba(130, 130, 130, 0.18);
+      backdrop-filter: blur(15px);
+      color: white;
+      border-radius: 20px;
+      width: 400px;
+      height: 300px;
+      padding-top: 20px;
+      padding-left: 30px;
+      margin-left: 200px;
+
+  }
+
+  .boy h2 {
+      margin-bottom: 20px;
+  }
+
+  .boy h2:hover {
+      color: #EF4444;
+  }
+
+  .p2 {
+      margin-top: 25px;
+  }
+
+  .boy img {
+      border-radius: 100%;
+      background: black;
+  }
+
+  .girl img {
+      border-radius: 100%;
+      background: black;
+  }
+
+  .girl {
+      background: rgba(130, 130, 130, 0.18);
+      backdrop-filter: blur(15px);
+      color: white;
+      border-radius: 20px;
+      width: 400px;
+      height: 300px;
+      padding-top: 10px;
+      margin-right: 200px;
+      padding-left: 30px;
+  }
+
+  .girl h2 {
+      margin-bottom: 20px;
+  }
+
+  .girl h2:hover {
+      color: #EF4444;
+  }
+
+  .p1 {
+      margin-top: 10px;
+  }
+
+  .p2 {
+      margin-top: 20px;
+  }
+
   .navbar ul {
       display: flex;
       justify-content: center;
       gap: 20px;
-      padding-top: 20px;
+      padding: 20px 20px;
       list-style: none;
       margin-left: 500px;
+
+
+  }
+
+  .navbar ul li {
+      text-decoration: none;
+      list-style: none;
+      color: white;
   }
 
   .navbar li:hover {
       color: #EF4444;
-  }
-
-
-  .icon {
-      display: flex;
-      align-items: end;
-      margin-right: 30px;
-      margin-bottom: 5px;
-      color: #EF4444;
-  }
-
-  .icon p {
-      font-size: 15px;
-      margin-bottom: 5px;
   }
 
   .lesson {
@@ -142,14 +433,18 @@
   }
 
   .english {
-      padding: 30px;
+      padding: 10px 30px;
       display: flex;
       justify-content: space-between;
-      color: white;
+
   }
 
-  .english h2:hover {
+  .english h2 {
       color: #EF4444;
+  }
+
+  .english h3 {
+      color: #fff;
   }
 
   .btn {
@@ -190,27 +485,58 @@
       color: black;
       border-radius: 20px;
       width: 1200px;
-      height: 280px;
+      height: 250px;
+      padding: 20px;
   }
 
   .option h4 {
       padding: 20px 20px;
   }
 
-  .answer ul {
+  /* .answer ul {
       list-style: none;
       display: flex;
       flex-direction: column;
       gap: 40px;
       margin-left: 30px;
       color: black;
-      padding-top: 20px;
+      padding-top: 20px; */
+  .answer ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
   }
 
-  .footer {
+  .answer li {
+      margin: 18px 0;
+  }
+
+  .answer label {
       display: flex;
-      margin-top: 80px;
-      width: 20px;
+      align-items: center;
+      gap: 15px;
+      font-size: 20px;
+      cursor: pointer;
+  }
+
+  .answer input[type="radio"] {
+      width: 22px;
+      height: 22px;
+      cursor: pointer;
+  }
+
+  .answer span {
+      font-size: 20px;
+  }
+
+
+
+  .footer {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 8px 0px;
       gap: 50px;
   }
 
@@ -228,4 +554,147 @@
       padding: 5px 40px;
       margin-left: 100px;
       background: #EF4444;
+  }
+
+  @media (max-width: 768px) {
+
+      .navbar {
+          flex-direction: column;
+          align-items: center;
+          text-align: center;
+      }
+
+      .navbar ul {
+          margin-left: 0;
+          flex-wrap: wrap;
+          gap: 15px;
+          padding: 15px;
+      }
+
+      #signup {
+          flex-direction: column;
+          padding: 20px;
+      }
+
+      .signupimg {
+          width: 90%;
+          height: auto;
+          margin-top: 20px;
+      }
+
+      .write-up,
+      .programs-list,
+      .lesson,
+      .container,
+      .option {
+          width: 90%;
+          margin: 20px auto;
+          height: auto;
+      }
+
+      .testimonial {
+          width: 95%;
+          height: auto;
+          flex-direction: column;
+          border-radius: 20px;
+          gap: 30px;
+          padding: 30px 0;
+      }
+
+      .boy,
+      .girl {
+          width: 90%;
+          margin: 0;
+          height: auto;
+      }
+
+      .contact {
+          flex-direction: column;
+          text-align: center;
+      }
+
+      .english {
+          flex-direction: column;
+          gap: 15px;
+      }
+
+      .footer {
+          flex-direction: column;
+          gap: 20px;
+      }
+
+      .btn2,
+      .btn3 {
+          margin-left: 0;
+      }
+  }
+
+
+  @media (max-width: 480px) {
+
+      body {
+          overflow-x: hidden;
+      }
+
+      .navbar {
+          padding: 10px;
+      }
+
+      .navbar ul {
+          flex-direction: column;
+          align-items: center;
+          gap: 10px;
+      }
+
+      .image {
+          flex-direction: column;
+          align-items: center;
+          text-align: center;
+      }
+
+      .form-group {
+          width: 100%;
+      }
+
+      .form-group input {
+          width: 95%;
+      }
+
+      .submit {
+          width: 100%;
+          float: none;
+      }
+
+      .modal {
+          width: 90%;
+      }
+
+      .write-up,
+      .programs-list,
+      .lesson,
+      .container,
+      .option,
+      .question h3 {
+          width: 95%;
+          margin: 15px auto;
+      }
+
+      .question h2 {
+          font-size: 22px;
+      }
+
+      .boy,
+      .girl {
+          width: 90%;
+          padding: 15px;
+      }
+
+      .answer ul {
+          margin-left: 10px;
+          gap: 20px;
+      }
+
+      .footer button {
+          width: 100%;
+      }
   }
